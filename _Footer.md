@@ -1,0 +1,1 @@
+*Enchanter's Bench is an unofficial port of Enchanting Plus (LGPL-3.0) by lclc98, Xkyouchoux, odininon and GnRSlash, maintained by Darkhax, with contributions from Jaredlll08, Shadows-of-Fire and translators. It is licensed under LGPL-3.0-or-later and is not affiliated with or endorsed by the original authors.*
