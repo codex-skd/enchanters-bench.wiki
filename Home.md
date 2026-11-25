@@ -1,6 +1,6 @@
 # Enchanter's Bench
 
-**Enchanter's Bench** is a NeoForge 1.21.1 mod that adds an advanced enchanting table. Instead of rolling random enchantments, you place an item in the table, choose exactly which enchantments you want and at which level, and pay the experience point cost.
+**Enchanter's Bench** is a NeoForge mod (Minecraft 1.21.1 and 26.1.2) that adds an advanced enchanting table. Instead of rolling random enchantments, you place an item in the table, choose exactly which enchantments you want and at which level, and pay the experience point cost.
 
 The mod is an unofficial port of Enchanting Plus and is currently in beta.
 
@@ -9,12 +9,13 @@ The mod is an unofficial port of Enchanting Plus and is currently in beta.
 | Minecraft | Loader | Enchanter's Bench | Branch |
 | --- | --- | --- | --- |
 | 1.21.1 | NeoForge 21.1.x | 0.0.0-beta.7 | `minecraft/1.21.1/neoforge-21.1.259/main` |
+| 26.1.2 | NeoForge 26.1.x | 0.0.0-beta.1 | `minecraft/26.1.2/neoforge-26.1.2.78/production` |
 
 ## Requirements
 
-- **Minecraft 1.21.1.**
+- **Minecraft 1.21.1 or 26.1.2.**
 - **NeoForge 21.1.x.** The mod is built against NeoForge 21.1.259 and requires 21.1.259 or newer.
-- **Java 21**, as required by NeoForge for Minecraft 1.21.1.
+- **Java 21** for Minecraft 1.21.1 and **Java 25** for 26.1.2, as required by NeoForge.
 - **No other mod dependencies.**
 - **Required on both the client and the server.** The enchanting screen and floating book rendering are client-side, while the table logic, per-player inventories and experience handling are server-side.
 
