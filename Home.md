@@ -12,11 +12,12 @@ The mod is an unofficial port of Enchanting Plus and is currently in beta.
 | 26.1.2 | NeoForge 26.1.x | 0.0.0-beta.1 | `minecraft/26.1.2/neoforge-26.1.2.78/production` |
 | 26.2 | NeoForge 26.2.x | 0.0.0-beta.1 | `minecraft/26.2/neoforge-26.2.0.57/production` |
 | 26.3 | NeoForge 26.3.x | 0.0.0-beta.1 | `minecraft/26.3/neoforge-26.3.0.115/production` |
+| 1.21.1 | Forge 52.1.x | 0.0.0-beta.1 | `minecraft/1.21.1/forge-52.1.21/production` |
 
 ## Requirements
 
 - **Minecraft 1.21.1, 26.1.2, 26.2 or 26.3.**
-- **NeoForge 21.1.x.** The mod is built against NeoForge 21.1.259 and requires 21.1.259 or newer.
+- **NeoForge 21.1.259+ or Forge 52.1.21+** (1.21.1 builds exist for both loaders).
 - **Java 21** for Minecraft 1.21.1 and **Java 25** for 26.x, as required by NeoForge.
 - **No other mod dependencies.**
 - **Required on both the client and the server.** The enchanting screen and floating book rendering are client-side, while the table logic, per-player inventories and experience handling are server-side.
