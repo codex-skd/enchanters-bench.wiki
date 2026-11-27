@@ -18,12 +18,15 @@ The mod is an unofficial port of Enchanting Plus and is currently in beta.
 | 26.3 | Forge 66.1.x | 0.0.0-beta.1 | `minecraft/26.3/forge-66.1.9/production` |
 | 1.20.1 | Forge 47.4.x | 0.0.0-beta.1 | `minecraft/1.20.1/forge-47.4.23/production` |
 | 1.21.1 | Fabric 0.19.x | 0.0.0-beta.1 | `minecraft/1.21.1/fabric-0.19.5/production` |
+| 26.1.2 | Fabric 0.19.x | 0.0.0-beta.1 | `minecraft/26.1.2/fabric-0.19.5/production` |
+| 26.2 | Fabric 0.19.x | 0.0.0-beta.1 | `minecraft/26.2/fabric-0.19.5/production` |
+| 26.3 | Fabric 0.19.x | 0.0.0-beta.1 | `minecraft/26.3/fabric-0.19.5/production` |
 
 ## Requirements
 
 - **Minecraft 1.20.1 (Forge only), 1.21.1, 26.1.2, 26.2 or 26.3.**
-- **NeoForge, Forge or Fabric** (Fabric also needs Fabric API): NeoForge 21.1.259+ / Forge 52.1.21+ on 1.21.1; builds for both loaders also exist for 26.1.2, 26.2 and 26.3.
-- **Java 17** for Minecraft 1.20.1, **Java 21** for Minecraft 1.21.1 and **Java 25** for 26.x, as required by NeoForge.
+- **NeoForge, Forge or Fabric** (Fabric also needs Fabric API): NeoForge 21.1.259+ / Forge 52.1.21+ / Fabric Loader 0.19.5+ on 1.21.1; builds for all three loaders also exist for 26.1.2, 26.2 and 26.3.
+- **Java 17** for Minecraft 1.20.1, **Java 21** for Minecraft 1.21.1 and **Java 25** for 26.x, as required by the loader.
 - **No other mod dependencies.**
 - **Required on both the client and the server.** The enchanting screen and floating book rendering are client-side, while the table logic, per-player inventories and experience handling are server-side.
 
